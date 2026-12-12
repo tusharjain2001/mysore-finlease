@@ -23,7 +23,7 @@ export const NAV_LINKS = [
 export const HERO_TRUST = [
   'Charges shared before you accept',
   'Guided, simple application',
-  'Led by CA Rasik Agarwal',
+  'Led by CA Deepak Agarwal',
 ]
 
 export const LOANS = [

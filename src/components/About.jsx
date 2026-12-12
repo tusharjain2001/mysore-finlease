@@ -45,7 +45,7 @@ export default function About() {
               aria-hidden="true"
               className="grid size-[72px] shrink-0 place-items-center rounded-full bg-linear-140 from-lime via-brand via-45% to-brand-deep font-display text-[1.6rem] font-semibold text-ink"
             >
-              RA
+              DA
             </span>
             <div>
               <p id="leader-name" className="font-display text-[1.6rem] leading-[1.2] font-medium text-white">

@@ -3,7 +3,7 @@
 export const SITE = {
   name: 'Mysore Finlease Private Limited',
   shortName: 'Mysore Finlease',
-  director: 'CA Rasik Agarwal',
+  director: 'CA Deepak Agarwal',
 
   phone: '+91XXXXXXXXXX', // for tel: links, e.g. '+919876543210'
   phoneDisplay: '+91 XXXXX XXXXX', // shown on the page, e.g. '+91 98765 43210'
