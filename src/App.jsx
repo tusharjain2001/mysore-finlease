@@ -14,7 +14,7 @@ export default function App() {
     <>
       <a
         href="#main"
-        className="absolute -top-16 left-4 z-[100] rounded-[10px] bg-brand px-4 py-2.5 font-bold text-ink transition-[top] duration-200 focus:top-3"
+        className="absolute -top-16 left-4 z-100 rounded-[10px] bg-brand px-4 py-2.5 font-bold text-ink transition-[top] duration-200 focus:top-3"
       >
         Skip to content
       </a>

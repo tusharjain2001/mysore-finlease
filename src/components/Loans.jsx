@@ -1,16 +1,15 @@
 import { ArrowRight } from 'lucide-react'
 import mark from '../assets/mark.webp'
-import { whatsappHref } from '../config/site'
+import { loanWhatsappHref } from '../config/site'
 import { LOANS } from '../data/content'
 import { cn } from '../lib/cn'
 import { Reveal } from './ui/Reveal'
 import { Eyebrow, Section, SectionLead, SectionTitle } from './ui/Section'
 
 function EnquireLink({ loan, dark, className }) {
-  const message = `Hello Mysore Finlease, I would like to know more about your ${loan.title.toLowerCase()}.`
   return (
     <a
-      href={whatsappHref(message)}
+      href={loanWhatsappHref(loan.title)}
       target="_blank"
       rel="noopener"
       className={cn(

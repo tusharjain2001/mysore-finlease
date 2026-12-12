@@ -26,16 +26,10 @@ export const HERO_TRUST = [
   'Led by CA Rasik Agarwal',
 ]
 
-export const HERO_STEPS = [
-  { label: 'Enquiry submitted', state: 'done' },
-  { label: 'Documents shared', state: 'done' },
-  { label: 'Eligibility review', state: 'current' },
-  { label: 'Approval & disbursement', state: 'todo' },
-]
-
 export const LOANS = [
   {
     title: 'Medical Emergency Loans',
+    short: 'Hospital admission, urgent treatment, medical bills',
     icon: HeartPulse,
     layout: 'feature',
     description:
@@ -44,18 +38,21 @@ export const LOANS = [
   },
   {
     title: 'Surgery & Hospitalisation Loans',
+    short: 'Planned or urgent surgery, hospital bills',
     icon: Hospital,
     description:
       'Support for planned or urgent surgeries, hospital bills, treatment expenses and related medical requirements.',
   },
   {
     title: 'Personal Loans',
+    short: 'Essential expenses and personal commitments',
     icon: Wallet,
     description:
       'For essential expenses, unexpected commitments and the other financial needs that come up at every stage of life.',
   },
   {
     title: 'Urgent Financial Assistance',
+    short: 'When timing matters',
     icon: Zap,
     layout: 'wide',
     description:

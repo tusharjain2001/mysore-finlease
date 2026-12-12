@@ -21,3 +21,6 @@ export const telHref = `tel:${SITE.phone}`
 
 export const whatsappHref = (text = 'Hello Mysore Finlease, I would like to know more about your loans.') =>
   `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`
+
+export const loanWhatsappHref = (loanTitle) =>
+  whatsappHref(`Hello Mysore Finlease, I would like to know more about your ${loanTitle.toLowerCase()}.`)
